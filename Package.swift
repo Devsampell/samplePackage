@@ -5,7 +5,9 @@ import PackageDescription
 
 let package = Package(
     name: "samplePackage",
-    products: [
+    platforms: [
+        .iOS(.v11) 
+    ], products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
             name: "samplePackage",
